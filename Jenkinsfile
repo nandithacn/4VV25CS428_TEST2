@@ -19,13 +19,13 @@ stage("2.Build & test"){
   }
 stage("3.build image"){ 
   steps{
-    bat "$DOCKER_CMD} built -t ${REGISTRY}/${IMAGE_NAME}:${BUILD_NUMBER} ."
+    bat "${DOCKER_CMD} built -t ${REGISTRY}/${IMAGE_NAME}:${BUILD_NUMBER} ."
   }
 }
 stage("4.push the image"){
   steps{
-   bat "{DOCKER_CMD push ${REGISTRY}/${IMAGE_NAME}:${BUILD_NUMBER}"
-     bat "{DOCKER_CMD push ${REGISTRY}/${IMAGE_NAME}:${BUILD_NUMBER}:latest"
+   bat "{DOCKER_CMD} push ${REGISTRY}/${IMAGE_NAME}:${BUILD_NUMBER}"
+     bat "{DOCKER_CMD} push ${REGISTRY}/${IMAGE_NAME}:${BUILD_NUMBER}:latest"
   }
 }
       }
