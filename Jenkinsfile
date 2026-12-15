@@ -2,7 +2,7 @@ pipeline{
   agent any
     environment{
       REGISTRY:"localhost:5000"
-      Image_Name:"registry"
+      IMAGE_NAME:"registry"
       DOCKER_CMD:"C:/Program Files/Docker/Docker/resources/bin/docker.exe"
     }
   stages{
