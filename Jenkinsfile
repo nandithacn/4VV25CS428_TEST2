@@ -19,12 +19,12 @@ stage("2.Build & test"){
   }
 stage("3.build image"){ 
   steps{
-    bat "docker build -t localhost:5000/registry:27 ."
+    bat "docker build -t localhost:5000/abh-app:28 ."
   }
 }
 stage("4.push the image"){
   steps{
-   bat "docker push localhost:5000/registry:27"
+   bat "docker push localhost:5000/abh-app:28"
   }
 }
       }
