@@ -14,7 +14,7 @@ pipeline{
 }
 stage("2.Build & test"){
       steps{ 
-        bat "C:/Users/STUDENT/AppData/Local/Programs/Python/Python313/python.exe"
+        bat "C:/Users/STUDENT/AppData/Local/Programs/Python/Python313/python.exe app.py"
       }
   }
 stage("3.build image"){ 
