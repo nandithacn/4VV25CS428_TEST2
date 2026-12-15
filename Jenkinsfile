@@ -3,7 +3,7 @@ pipeline{
     environment{
       REGISTRY:"localhost:5000"
       Image_Name:"registry"
-      DOCKER_CMD:"C:\Program Files\Docker\Docker\resources\bin\docker.exe"
+      DOCKER_CMD:"C:/Program Files/Docker/Docker/resources/bin/docker.exe"
     }
   stages{
   
@@ -14,7 +14,7 @@ pipeline{
 }
 stage("2.Build & test){
       steps{ 
-        bat "C:\Users\STUDENT\AppData\Local\Programs\Python\Python313\python.exe app.py"
+        bat "C:/Users/STUDENT/AppData/Local/Programs/Python/Python313/python.exe app.py"
       }
   }
 stage("3.build image"){ 
