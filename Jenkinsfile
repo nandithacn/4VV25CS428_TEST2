@@ -3,7 +3,7 @@ pipeline{
     environment{
       REGISTRY="localhost:5000"
       IMAGE_NAME="registry"
-      DOCKER_CMD="C:/Program Files/Docker/Docker/resources/bin/docker"
+      DOCKER_CMD="C:\Users\STUDENT\Desktop\Docker"
     }
   stages{
   
