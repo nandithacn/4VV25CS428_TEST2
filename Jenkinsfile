@@ -19,13 +19,12 @@ stage("2.Build & test"){
   }
 stage("3.build image"){ 
   steps{
-    bat "${DOCKER_CMD} build -t ${REGISTRY}/${IMAGE_NAME}:${BUILD_NUMBER}"
+    bat "docker build -t localhost:5000/registry:22 ."
   }
 }
 stage("4.push the image"){
   steps{
-   bat "{DOCKER_CMD} push ${REGISTRY}/${IMAGE_NAME}:${BUILD_NUMBER}"
-     bat "{DOCKER_CMD} push ${REGISTRY}/${IMAGE_NAME}:${BUILD_NUMBER}:latest"
+   bat "docker push localhost:5000/registry:22"
   }
 }
       }
