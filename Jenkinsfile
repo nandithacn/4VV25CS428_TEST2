@@ -12,7 +12,7 @@ pipeline{
     checkout scm
   }
 }
-stage("2.Build & test){
+stage("2.Build & test"){
       steps{ 
         bat "C:/Users/STUDENT/AppData/Local/Programs/Python/Python313/python.exe app.py"
       }
