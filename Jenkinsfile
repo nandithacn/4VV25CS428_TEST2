@@ -4,7 +4,7 @@ pipeline {
     environment {
         REGISTRY = "localhost:5000"
         IMAGE_NAME = "abh-app"
-        DOCKER_CMD="C:/Program Files/Docker/Docker/resources/bin/docker.exe"
+        DOCKER_CMD="C:/Users/STUDENT/AppData/Roaming/Microsoft/Windows/Start Menu/Programs"
     }
 
     stages {
