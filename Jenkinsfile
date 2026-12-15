@@ -2,7 +2,7 @@ pipeline{
   agent any
     environment{
       REGISTRY="localhost:5000"
-      IMAGE_NAME="registry"
+      IMAGE_NAME="abh-app"
       DOCKER_CMD="C:/Program Files/Docker/Docker/resources/bin/docker.exe"
     }
   stages{
